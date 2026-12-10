@@ -1,0 +1,38 @@
+/* VOICE: calm, credible, technical — a research lab's annual review rather than a sales page.
+   IDEA: the site behaves like a trained network's activation map: nodes light up where there is evidence.
+   PICTURE: an original live neural-field canvas; per-project SVG diagrams (heatmaps, graphs, diffs, motion curves). No people.
+   COLOUR & TYPE: night #080B12 field, sky #38BDF8 lead accent, violet #8B5CF6 support; Space Grotesk + Inter, IBM Plex Sans Arabic for RTL.
+   LAYOUT: landing = one composed screen with four actions; portfolio = long document with sticky section links. */
+:root{
+  --bg:#080B12;--bg2:#0B1220;--card:#101827;--line:#1B2A44;--line2:#24385a;
+  --sky:#38BDF8;--vio:#8B5CF6;--ink:#F8FAFC;--mute:#94A3B8;--dim:#64748B;
+  --r:14px;--max:1180px;
+  --hf:"Space Grotesk","IBM Plex Sans Arabic",system-ui,sans-serif;
+  --bf:"Inter","IBM Plex Sans Arabic",system-ui,sans-serif;
+  color-scheme:dark;
+}
+:lang(ar){--hf:"IBM Plex Sans Arabic","Space Grotesk",system-ui,sans-serif;--bf:"IBM Plex Sans Arabic","Inter",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--bf);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--hf);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+:lang(ar) h1,:lang(ar) h2,:lang(ar) h3{letter-spacing:0;line-height:1.3}
+p{margin:0}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:10px 18px;border-radius:10px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;cursor:pointer;text-decoration:none;transition:border-color .2s,background .2s,transform .2s}
+.btn:hover{border-color:var(--sky);text-decoration:none}
+.btn.pri{background:var(--sky);border-color:var(--sky);color:#04121d}
+.btn.pri:hover{background:#7dd3fc}
+.btn svg{width:18px;height:18px;flex:none}
+.lang{min-height:40px;min-width:44px;padding:6px 14px;border-radius:999px;border:1px solid var(--line2);background:transparent;cursor:pointer;font-weight:600;font-size:14px}
+.lang:hover{border-color:var(--sky)}
+.ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:999px;border:1px solid var(--line2);color:var(--ink)}
+.ico:hover{border-color:var(--sky);color:var(--sky)}
+.ico svg{width:19px;height:19px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
