@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wasan Aljohani — Portfolio</title>
+<meta name="claude:search" content="A bilingual English and Arabic professional portfolio for an Artificial Intelligence graduate. Visitors read the profile, education, experience timeline, four AI projects with original diagrams, evidence-linked skills, a filterable gallery of certificates and recommendation letters that open in a document viewer, and a contact section. Dark technical design like a developer or data-science CV site.">
+<meta name="description" content="Portfolio of Wasan Hani Aljohani — AI graduate: experience, projects, skills, certificates and recommendation letters.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.band{padding:clamp(48px,7vw,96px) 0;border-top:1px solid var(--line)}
+.band.alt{background:var(--bg2)}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.hd h2{font-size:clamp(30px,4vw,44px)}
+.hd p{color:var(--mute);max-width:60ch}
+.kick{display:flex;align-items:center;gap:10px;color:var(--sky);font:500 14px var(--hf);margin-bottom:10px}
+.kick::before{content:"";width:22px;height:1px;background:var(--sky)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body data-title-ar="وسن الجهني — ملف الأعمال">
+
+<style>
+.bar{position:sticky;top:0;z-index:20;background:rgba(8,11,18,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.home{display:flex;align-items:center;gap:10px;color:var(--ink);font:600 15px var(--hf);white-space:nowrap}
+.home:hover{text-decoration:none;color:var(--sky)}
+.home svg{width:28px;height:28px}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;margin-inline:8px}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;color:var(--mute);font-size:14px;padding:10px 12px;border-radius:8px;white-space:nowrap}
+.links a:hover,.links a.on{color:var(--ink);background:var(--card);text-decoration:none}
+@media(max-width:760px){.bar .wrap{flex-wrap:wrap;gap:4px;padding-block:8px}.links{order:3;flex-basis:100%;margin:0}.home span{display:none}.bar .lang{margin-inline-start:auto}}
+</style>
+<header class="bar">
+  <div class="wrap">
+    <a class="home" href="index.html" aria-label="Home" data-ar-label="الرئيسية">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#101827" stroke="#24385a"/><path d="M7 10l4.5 12L16 12l4.5 10L25 10" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="12" r="2" fill="#8B5CF6"/></svg>
+      <span data-ar="وسن الجهني">Wasan Aljohani</span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#about" data-ar="نبذة">About</a>
+      <a href="#experience" data-ar="الخبرات">Experience</a>
+      <a href="#projects" data-ar="المشاريع">Projects</a>
+      <a href="#skills" data-ar="المهارات">Skills</a>
+      <a href="#certificates" data-ar="الشهادات">Certificates</a>
+      <a href="#letters" data-ar="التوصيات">Recommendations</a>
+      <a href="#cv" data-ar="السيرة الذاتية">CV</a>
+      <a href="#contact" data-ar="التواصل">Contact</a>
+    </nav>
+    <button class="lang" type="button">العربية</button>
+  </div>
+</header>
+
+<style>
+.intro{padding:clamp(40px,6vw,80px) 0;position:relative;overflow:hidden}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.intro h1{font-size:clamp(36px,5vw,56px)}
+:lang(ar) .intro .ar{display:none}
+.intro .ar{font:600 22px "IBM Plex Sans Arabic",sans-serif;color:var(--mute);margin-bottom:8px}
+.intro .lead{margin-top:18px;font-size:18px;color:#cbd5e1;max-width:62ch}
+.intro .lead+p{margin-top:12px;color:var(--mute);max-width:62ch}
+.intro .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.facts{padding:22px;display:grid;gap:0}
+.facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts div:last-child{border:0}
+.facts dt{color:var(--mute)}
+.facts dd{margin:0;font-weight:500}
+.gridbg{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(var(--line2) 1px,transparent 1.2px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+@media(max-width:820px){.intro .wrap{grid-template-columns:1fr}}
+</style>
+<section class="intro" id="about">
+  <div class="gridbg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <p class="ar" lang="ar">وسن هاني الجهني</p>
+      <h1 data-ar="وسن هاني الجهني">Wasan Hani Aljohani</h1>
+      <p class="lead" data-ar="خريجة حديثة في الذكاء الاصطناعي تجمع بين تحليل البيانات وتعلّم الآلة والرؤية الحاسوبية، مع اهتمام متزايد بتطبيقات النماذج اللغوية الكبيرة والوكلاء الذكية.">Recent Artificial Intelligence graduate combining data analysis, machine learning and computer vision, with a growing focus on applications built on large language models and AI agents.</p>
+      <p data-ar="اكتسبت خبرة عملية في تحليل البيانات وبناء لوحات المعلومات خلال التدريب التعاوني في ماستروركس بالرياض، ودعمت طلاب البرمجة كائنية التوجه مساعدةً للتدريس، وقادت فريق مشروع التخرج. أسعى للمساهمة في مشاريع تقنية وبيانات ذات أثر حقيقي.">Hands-on experience analysing data and building dashboards during cooperative training at Master Works in Riyadh, supporting object-oriented programming students as a teaching assistant, and leading her graduation project team. Looking to contribute to meaningful technology and data projects.</p>
+      <div class="row">
+        <a class="btn pri" href="#contact" data-ar="تواصل معي">Get in touch</a>
+        <a class="btn" href="#cv" data-ar="السيرة الذاتية">View CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/wasanaljohani/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/wa6an" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <dl class="card facts">
+      <div><dt data-ar="الدرجة">Degree</dt><dd data-ar="بكالوريوس الذكاء الاصطناعي">B.Sc. Artificial Intelligence</dd></div>
+      <div><dt data-ar="الجامعة">University</dt><dd data-ar="جامعة الأمير مقرن بن عبدالعزيز، المدينة المنورة">Prince Mugrin University, Medina</dd></div>
+      <div><dt data-ar="المعدل">GPA</dt><dd data-ar="3.50 من 4.00">3.50 / 4.00</dd></div>
+      <div><dt data-ar="التخرج">Graduated</dt><dd>2026</dd></div>
+      <div><dt data-ar="الموقع">Location</dt><dd data-ar="المملكة العربية السعودية">Saudi Arabia</dd></div>
+      <div><dt data-ar="اللغات">Languages</dt><dd data-ar="العربية، الإنجليزية">Arabic, English</dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.edu{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}
+.edu .card{padding:26px}
+.edu h3{font-size:22px}
+.edu .meta{color:var(--mute);margin-top:6px}
+.edu ul{margin:16px 0 0;padding-inline-start:20px;color:#cbd5e1}
+.edu li{margin:6px 0}
+.grade{display:flex;gap:14px;align-items:center;margin-top:14px}
+.grade b{font:700 38px var(--hf);color:var(--sky)}
+@media(max-width:820px){.edu{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="education">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="التعليم">Education</p><h2 data-ar="أساس أكاديمي في الذكاء الاصطناعي">An academic foundation in AI</h2></div></div>
+    <div class="edu">
+      <article class="card">
+        <h3 data-ar="بكالوريوس الذكاء الاصطناعي">Bachelor's Degree in Artificial Intelligence</h3>
+        <p class="meta" data-ar="جامعة الأمير مقرن بن عبدالعزيز · كلية الحاسب الآلي والعلوم السيبرانية · تخرجت 2026">Prince Mugrin University · College of Computer and Cyber Sciences · Graduated 2026</p>
+        <div class="grade"><b>3.50</b><span data-ar="المعدل التراكمي من 4.00">cumulative GPA out of 4.00</span></div>
+        <ul>
+          <li data-ar="مقررات ذات صلة: علم البيانات، التفاعل بين الإنسان والحاسب، التعلّم العميق، البرمجة كائنية التوجه.">Relevant coursework: Data Science, Human-Computer Interaction, Deep Learning, Object-Oriented Programming.</li>
+          <li data-ar="قادت فريق مشروع التخرج.">Led the graduation project team.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 data-ar="التميّز في الرياضيات">Mathematics with distinction</h3>
+        <p class="meta" data-ar="موثّق في خطاب أ.د. إبراهيم الصبيحي">Documented in Prof. Dr. I. A. Al-Subaihi's letter</p>
+        <div class="grade"><b>A+</b><span data-ar="الجبر الخطي (رياض 204)">Linear Algebra (Math 204)</span></div>
+        <div class="grade"><b>A+</b><span data-ar="الطرق العددية (رياض 303)">Numerical Methods (Math 303)</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{position:relative;display:grid;gap:18px;padding-inline-start:28px}
+.tl::before{content:"";position:absolute;inset-inline-start:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--sky),var(--vio))}
+.job{position:relative;padding:22px 24px}
+.job::before{content:"";position:absolute;inset-inline-start:-27px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--sky)}
+.job.v::before{border-color:var(--vio)}
+.job header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px}
+.job h3{font-size:20px}
+.job .org{color:var(--sky);font-weight:500;margin-top:4px}
+.job time{color:var(--mute);font-size:14px;white-space:nowrap}
+.job ul{margin:12px 0 0;padding-inline-start:20px;color:#cbd5e1}
+.job li{margin:5px 0}
+.job .doc{margin-top:14px}
+.vol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.vol .card{padding:18px}
+.vol h4{margin:0 0 6px;font:600 16px var(--hf)}
+.vol p{color:var(--mute);font-size:15px}
+.sub{font:600 20px var(--hf);margin-top:44px}
+@media(max-width:820px){.vol{grid-template-columns:1fr}}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="الخبرات">Experience</p><h2 data-ar="خبرة عملية في البيانات والتعليم">Practical experience in data and teaching</h2></div><p data-ar="كل دور مرتبط بوثيقته الأصلية حيثما توفرت.">Each role links to its original document where one exists.</p></div>
+    <div class="tl">
+      <article class="card job">
+        <header><div><h3 data-ar="متدربة تطوير وبناء نماذج الذكاء الاصطناعي">AI Model Development and Building — Intern</h3><p class="org" data-ar="أكاديمية طويق">Tuwaiq Academy</p></div><time data-ar="يوليو – سبتمبر 2026 · 3 أشهر">Jul – Sep 2026 · 3 months</time></header>
+        <ul><li data-ar="برنامج تدريبي لمدة ثلاثة أشهر في تطوير نماذج الذكاء الاصطناعي وبنائها، مدرج في السيرة الذاتية.">Three-month internship programme in developing and building AI models, as listed on the CV.</li></ul>
+      </article>
+      <article class="card job">
+        <header><div><h3 data-ar="متدربة محللة بيانات (تدريب تعاوني)">Data Analyst Trainee (Cooperative Training)</h3><p class="org" data-ar="ماستروركس — شركة الأعمال البارعة لتقنية المعلومات، الرياض">Master Works, Riyadh</p></div><time data-ar="15 يونيو – 31 أغسطس 2025">15 Jun – 31 Aug 2025</time></header>
+        <ul>
+          <li data-ar="حللت أكثر من 3 مجموعات بيانات داخلية أسبوعياً لاستخراج مؤشرات تدعم قرارات المشاريع في وحدتي عمل.">Analysed 3+ internal datasets per week to extract indicators supporting project decisions across 2 business units.</li>
+          <li data-ar="بنت وحدّثت أكثر من 5 لوحات معلومات وتقارير منظمة لكبار أعضاء الفريق، مما قلّل وقت إعداد التقارير يدوياً بنحو 15%.">Built and maintained 5+ dashboards and structured reports for senior team members, cutting manual reporting time by around 15%.</li>
+          <li data-ar="رصدت فجوات وتناقضات في أكثر من 100 سجل، مما رفع موثوقية البيانات للتحليلات اللاحقة.">Identified gaps and inconsistencies across 100+ records, improving dataset reliability for downstream analysis.</li>
+          <li data-ar="وصفتها الشركة في شهادة التدريب بأنها متدربة جادة تمتلك قدرات عملية مميزة.">Recognised in the training certificate as a dedicated trainee with exceptional practical skills.</li>
+        </ul>
+        <div class="doc"><button class="btn" type="button" data-open="masterworks-training" data-ar="عرض شهادة التدريب">View training certificate</button></div>
+      </article>
+      <article class="card job">
+        <header><div><h3 data-ar="مساعدة تدريس — البرمجة كائنية التوجه (جافا)">Teaching Assistant — Object-Oriented Programming (Java)</h3><p class="org" data-ar="جامعة الأمير مقرن بن عبدالعزيز">Prince Mugrin University</p></div><time data-ar="يناير – أبريل 2025">Jan – Apr 2025</time></header>
+        <ul>
+          <li data-ar="دعمت أكثر من 20 طالباً في كل جلسة لتطبيق مفاهيم البرمجة كائنية التوجه بلغة جافا خلال أكثر من 15 ساعة معمل أسبوعياً.">Supported 20+ students per session in applying object-oriented concepts in Java across 15+ weekly lab hours.</li>
+          <li data-ar="راجعت وصححت أكثر من 30 برنامجاً للطلاب شهرياً، مما خفّض الأخطاء البرمجية الشائعة بنحو 20% خلال الفصل.">Reviewed and debugged 30+ student programs per month, reducing common coding errors by around 20% over the semester.</li>
+        </ul>
+        <div class="doc"><button class="btn" type="button" data-open="letter-albalawi" data-ar="عرض خطاب المشرفة">View supervisor's letter</button></div>
+      </article>
+      <article class="card job v">
+        <header><div><h3 data-ar="قائدة فريق مشروع التخرج">Graduation Project Team Leader</h3><p class="org" data-ar="جامعة الأمير مقرن بن عبدالعزيز">Prince Mugrin University</p></div><time>2026</time></header>
+        <ul><li data-ar="قادت فريق مشروع التخرج في تخصص الذكاء الاصطناعي.">Led the team delivering the Artificial Intelligence graduation project.</li></ul>
+      </article>
+    </div>
+
+    <h3 class="sub" data-ar="العمل التطوعي">Volunteering</h3>
+    <div class="vol">
+      <div class="card"><h4 data-ar="مبادرة إجلالهم">Ijlahum Initiative</h4><p data-ar="مرشدة مخاطر في فعاليتين، ووجّهت أكثر من 15 مشاركاً في كل جلسة حول بروتوكولات السلامة.">Risk guide at 2 events, orienting 15+ participants per session on safety protocols.</p></div>
+      <div class="card"><h4 data-ar="برنامج برسمنا للإبداع">Barsimna Creativity Program</h4><p data-ar="دعمت أنشطة تنمية الإبداع لأكثر من 10 مشاركين في جلسات منظمة.">Supported creativity activities for 10+ participants across structured sessions.</p></div>
+      <div class="card"><h4 data-ar="مبادرة التقنية لغة المستقبل">Technology is the Language of the Future</h4><p data-ar="قدّمت محتوى توعوياً تقنياً تمهيدياً لأكثر من 20 حاضراً.">Delivered introductory technology awareness content to 20+ attendees.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.pc{overflow:hidden;display:flex;flex-direction:column}
+.pc svg{display:block;width:100%;height:auto;background:#0a1222;border-bottom:1px solid var(--line)}
+.pc .in{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pc h3{font-size:22px}
+.pc p{color:#cbd5e1}
+.pc .chips{margin-top:auto}
+.pc .chip{color:var(--sky);border-color:#1e4a63}
+@media(max-width:820px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="المشاريع">Projects</p><h2 data-ar="مشاريع ذكاء اصطناعي لمشكلات حقيقية">AI projects aimed at real problems</h2></div><p data-ar="الرسوم توضيحية أصلية لفكرة كل مشروع، وليست لقطات شاشة. الشيفرة على GitHub.">Illustrations are original diagrams of each idea, not screenshots. Code lives on <a href="https://github.com/wa6an" target="_blank" rel="noopener">GitHub</a>.</p></div>
+    <div class="proj">
+      <article class="card pc">
+        <svg dir="ltr" viewBox="0 0 320 170" role="img" aria-label="Density heatmap with detection boxes">
+          <g id="hm"></g>
+          <g fill="none" stroke="#38BDF8" stroke-width="1.6"><rect x="34" y="40" width="70" height="52" rx="3"/><rect x="150" y="70" width="58" height="60" rx="3"/></g>
+          <rect x="236" y="28" width="62" height="46" rx="3" fill="none" stroke="#8B5CF6" stroke-width="1.6" stroke-dasharray="5 4"/>
+          <g font-family="Inter,sans-serif" font-size="9" fill="#F8FAFC"><rect x="34" y="28" width="62" height="12" fill="#38BDF8"/><text x="38" y="37" fill="#04121d">density 0.82</text><rect x="236" y="16" width="48" height="12" fill="#8B5CF6"/><text x="240" y="25">free zone</text></g>
+        </svg>
+        <div class="in">
+          <h3 data-ar="نظام مراقبة الحشود الذكي">Smart Crowd Monitoring System</h3>
+          <p data-ar="نظام رؤية حاسوبية آني يرصد كثافة الحشود ويحدد المساحات المتاحة، لدعم إدارة السلامة في البيئات شديدة الازدحام.">A real-time computer vision system that measures crowd density and detects available space, supporting safety management in highly populated environments.</p>
+          <div class="chips"><span class="chip">YOLO</span><span class="chip">OpenCV</span><span class="chip">Python</span><span class="chip" data-ar="رؤية آنية">Real-time vision</span></div>
+        </div>
+      </article>
+      <article class="card pc">
+        <svg dir="ltr" viewBox="0 0 320 170" role="img" aria-label="Route network with a recommended safe path">
+          <g stroke="#24385a" stroke-width="1.4" fill="none"><path d="M30 130L80 95L140 120L190 70L250 95L292 45M80 95L95 40L160 30L190 70M140 120L200 140L250 95M160 30L230 25L292 45"/></g>
+          <path d="M30 130L80 95L95 40L160 30L230 25L292 45" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+          <g fill="#101827" stroke="#94A3B8" stroke-width="1.4"><circle cx="140" cy="120" r="6"/><circle cx="190" cy="70" r="6"/><circle cx="250" cy="95" r="6"/><circle cx="200" cy="140" r="6"/></g>
+          <g fill="#38BDF8"><circle cx="30" cy="130" r="7"/><circle cx="80" cy="95" r="5"/><circle cx="95" cy="40" r="5"/><circle cx="160" cy="30" r="5"/><circle cx="230" cy="25" r="5"/></g>
+          <circle cx="292" cy="45" r="9" fill="#8B5CF6"/><circle cx="190" cy="70" r="16" fill="#8B5CF6" opacity=".18"/>
+          <text x="166" y="98" font-family="Inter,sans-serif" font-size="9" fill="#94A3B8">high load</text>
+        </svg>
+        <div class="in">
+          <h3>HajjSafe</h3>
+          <p data-ar="منصة مدعومة بالذكاء الاصطناعي لتعزيز سلامة الحجاج، تطبّق تعلّم الآلة وأنظمة التوصية لتقديم إرشادات مخصصة مبنية على البيانات.">An AI-powered platform to enhance pilgrims' safety during Hajj, applying machine learning and recommendation techniques to deliver personalised, data-driven guidance.</p>
+          <div class="chips"><span class="chip" data-ar="تعلّم الآلة">Machine learning</span><span class="chip" data-ar="أنظمة التوصية">Recommender systems</span><span class="chip">Python</span></div>
+        </div>
+      </article>
+      <article class="card pc">
+        <svg dir="ltr" viewBox="0 0 320 170" role="img" aria-label="Two documents compared line by line">
+          <g fill="#101827" stroke="#24385a"><rect x="22" y="18" width="104" height="134" rx="6"/><rect x="194" y="18" width="104" height="134" rx="6"/></g>
+          <g fill="#334155"><rect x="34" y="34" width="70" height="6" rx="3"/><rect x="34" y="52" width="80" height="6" rx="3"/><rect x="34" y="70" width="60" height="6" rx="3"/><rect x="34" y="88" width="78" height="6" rx="3"/><rect x="34" y="106" width="66" height="6" rx="3"/><rect x="34" y="124" width="74" height="6" rx="3"/><rect x="206" y="34" width="76" height="6" rx="3"/><rect x="206" y="52" width="64" height="6" rx="3"/><rect x="206" y="70" width="80" height="6" rx="3"/><rect x="206" y="88" width="58" height="6" rx="3"/><rect x="206" y="106" width="72" height="6" rx="3"/><rect x="206" y="124" width="68" height="6" rx="3"/></g>
+          <g fill="none" stroke-width="1.5"><path d="M114 55C155 55 165 37 206 37" stroke="#38BDF8"/><path d="M104 91C150 91 160 73 206 73" stroke="#38BDF8"/><path d="M108 127C150 127 160 109 206 109" stroke="#8B5CF6" stroke-dasharray="4 3"/></g>
+          <rect x="204" y="104" width="78" height="10" rx="3" fill="none" stroke="#8B5CF6"/>
+          <text x="140" y="160" font-family="Inter,sans-serif" font-size="9" fill="#94A3B8">circular ↔ policy</text>
+        </svg>
+        <div class="in">
+          <h3 data-ar="محلل الأثر التنظيمي بالذكاء الاصطناعي">AI Regulatory Impact Analyzer</h3>
+          <p data-ar="منصة امتثال تقارن التعاميم التنظيمية بسياسات البنك الداخلية باستخدام نماذج الذكاء الاصطناعي، وتولّد توصيات امتثال منظمة لأكثر من 3 مجالات سياسات.">A compliance platform that compares regulatory circulars with a bank's internal policies using AI models, generating structured compliance recommendations across 3+ policy areas.</p>
+          <div class="chips"><span class="chip" data-ar="نماذج لغوية كبيرة">LLMs</span><span class="chip" data-ar="مقارنة المستندات">Document comparison</span><span class="chip" data-ar="الامتثال">Compliance</span></div>
+        </div>
+      </article>
+      <article class="card pc">
+        <svg dir="ltr" viewBox="0 0 320 170" role="img" aria-label="Movement angle curve against a target band">
+          <g fill="#101827" stroke="#24385a"><rect x="20" y="14" width="40" height="26" rx="3"/><rect x="66" y="14" width="40" height="26" rx="3"/><rect x="112" y="14" width="40" height="26" rx="3"/><rect x="158" y="14" width="40" height="26" rx="3"/><rect x="204" y="14" width="40" height="26" rx="3"/><rect x="250" y="14" width="40" height="26" rx="3"/></g>
+          <g stroke="#38BDF8" stroke-width="1.4" fill="none"><path d="M30 33l10-12 10 10M76 33l10-8 10 6M122 33l10-14 10 12M168 33l10-10 10 8M214 33l10-15 10 13M260 33l10-11 10 9"/></g>
+          <rect x="20" y="70" width="280" height="30" fill="#38BDF8" opacity=".08"/>
+          <path d="M20 132C45 132 50 76 75 76S105 128 130 128 160 82 185 82 215 120 240 112 275 70 300 74" fill="none" stroke="#38BDF8" stroke-width="2.4"/>
+          <circle cx="240" cy="112" r="5" fill="#8B5CF6"/>
+          <g font-family="Inter,sans-serif" font-size="9" fill="#94A3B8"><text x="24" y="66">target range</text><text x="214" y="138">feedback</text></g>
+        </svg>
+        <div class="in">
+          <h3 data-ar="رعاية">Riayah</h3>
+          <p data-ar="مساعد علاج طبيعي يحلل مقاطع التمارين بالرؤية الحاسوبية لتقييم جودة الحركة، ويدمج النماذج اللغوية الكبيرة لتوليد ملاحظات تأهيل مخصصة للمرضى.">An AI physiotherapy assistant that analyses exercise videos with computer vision to assess movement quality, integrated with LLMs to generate personalised rehabilitation feedback.</p>
+          <div class="chips"><span class="chip" data-ar="رؤية حاسوبية">Computer vision</span><span class="chip" data-ar="نماذج لغوية كبيرة">LLMs</span><span class="chip" data-ar="تحليل الفيديو">Video analysis</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sk .card{padding:20px 22px}
+.sk h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.sk h3 i{width:10px;height:10px;border-radius:3px;background:var(--sky);flex:none}
+.sk .tools{margin:10px 0 12px;color:#e2e8f0}
+.ev{font-size:14px;color:var(--mute)}
+.ev b{color:var(--dim);font-weight:500}
+.soft{margin-top:24px}
+@media(max-width:820px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="المهارات">Skills</p><h2 data-ar="مهارات مدعومة بالأدلة">Skills, each with its evidence</h2></div><p data-ar="لا تُدرج مهارة دون مشروع أو تدريب أو وثيقة تدعمها.">No skill is listed without a project, role or document behind it.</p></div>
+    <div class="sk" id="skills-list"></div>
+    <div class="soft"><p class="kick" data-ar="مهارات شخصية">Professional skills</p>
+      <div class="chips"><span class="chip" data-ar="كتابة التقارير الفنية">Technical report writing</span><span class="chip" data-ar="حل المشكلات">Problem solving</span><span class="chip" data-ar="الاهتمام بالتفاصيل">Attention to detail</span><span class="chip" data-ar="إدارة الوقت">Time management</span><span class="chip" data-ar="التواصل الواضح">Clear communication</span><span class="chip" data-ar="القيادة والعمل الجماعي">Team leadership</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.flt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.flt button{min-height:40px;padding:6px 16px;border-radius:999px;border:1px solid var(--line2);background:transparent;cursor:pointer;font-size:14px;color:var(--mute)}
+.flt button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#04121d;font-weight:600}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.ct{display:flex;flex-direction:column;overflow:hidden}
+.ct .th{all:unset;cursor:zoom-in;display:block;aspect-ratio:4/3;background:#e8edf3;overflow:hidden;border-bottom:1px solid var(--line)}
+.ct .th:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
+.ct .th img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .3s}
+.ct .th:hover img{transform:scale(1.03)}
+.ct .in{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ct .iss{color:var(--sky);font-size:13px;font-weight:600}
+.ct h3{font-size:16.5px;line-height:1.3}
+.ct .dt{color:var(--mute);font-size:14px}
+.ct .id{font-size:13px;color:var(--dim);overflow-wrap:anywhere}
+.ct .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.ct .acts .btn{min-height:40px;padding:6px 12px;font-size:14px}
+.also{margin-top:28px;padding:18px 22px}
+.also ul{margin:8px 0 0;padding-inline-start:20px;color:#cbd5e1}
+.also p{color:var(--mute);font-size:14px}
+</style>
+<section class="band alt" id="certificates">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="الشهادات">Certificates</p><h2 data-ar="الشهادات والوثائق الأصلية">Certifications and original documents</h2></div><p data-ar="اضغط على أي شهادة لعرضها كاملة. أرقام التحقق منقولة من الوثائق نفسها.">Select any certificate to view it full size. Credential IDs are transcribed from the documents themselves.</p></div>
+    <div class="flt" role="group" aria-label="Filter certificates" id="flt"></div>
+    <div class="certs" id="cert-grid"></div>
+    <div class="card also">
+      <h3 style="font-size:17px" data-ar="مدرجة أيضاً في السيرة الذاتية">Also listed on the CV</h3>
+      <ul>
+        <li data-ar="الذكاء الاصطناعي الوكيلي: بناء وكلاء ذكاء اصطناعي قائمة على البيانات — LinkedIn Learning، يونيو 2025">Agentic AI: Building Data-First AI Agents — LinkedIn Learning, Jun 2025</li>
+        <li data-ar="الأسس: البيانات في كل مكان — Google عبر Coursera، 12 ساعة، يوليو 2026">Foundations: Data, Data, Everywhere — Google (Coursera), 12 hours, Jul 2026</li>
+        <li data-ar="تطوير وبناء نماذج الذكاء الاصطناعي — أكاديمية طويق، تدريب 3 أشهر، يوليو – سبتمبر 2026">AI Model Development and Building — Tuwaiq Academy, 3-month internship, Jul – Sep 2026</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.lt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.lt .card{display:flex;flex-direction:column;overflow:hidden}
+.lt .th{all:unset;cursor:zoom-in;display:block;height:220px;overflow:hidden;background:#eef1f5;border-bottom:1px solid var(--line)}
+.lt .th img{width:100%;object-fit:cover;object-position:top}
+.lt .in{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.lt blockquote{margin:0;padding-inline-start:14px;border-inline-start:2px solid var(--vio);color:#e2e8f0;font-size:15.5px}
+.lt .who{margin-top:auto;font-size:14px;color:var(--mute)}
+.lt .who b{display:block;color:var(--ink);font:600 16px var(--hf)}
+@media(max-width:900px){.lt{grid-template-columns:1fr}}
+</style>
+<section class="band" id="letters">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="التوصيات">Recommendations</p><h2 data-ar="خطابات توصية من أعضاء هيئة التدريس">Letters from faculty</h2></div><p data-ar="ثلاثة خطابات أصلية من جامعة الأمير مقرن بن عبدالعزيز.">Three original letters from Prince Mugrin University faculty.</p></div>
+    <div class="lt">
+      <article class="card"><button class="th" type="button" data-open="letter-alsubaihi" aria-label="View letter"><img src="assets/thumbs/letter-alsubaihi.jpg" alt="Recommendation letter from Prof. Dr. I. A. Al-Subaihi" loading="lazy"></button>
+        <div class="in"><blockquote data-ar="أكملت الجبر الخطي والطرق العددية بتقدير A+ في كليهما، وأظهرت تميزاً أكاديمياً ودقة وعقلية تحليلية.">Earned A+ in both Linear Algebra and Numerical Methods, showing academic excellence, precision and a strong analytical mindset.</blockquote>
+          <p class="who"><b data-ar="أ.د. إبراهيم الصبيحي">Prof. Dr. I. A. Al-Subaihi</b><span data-ar="عمادة الخدمات التعليمية، قسم الدراسات العامة · 25 يناير 2026">Department of General Studies · 25 Jan 2026</span></p>
+          <button class="btn" type="button" data-open="letter-alsubaihi" data-ar="قراءة الخطاب">Read letter</button></div></article>
+      <article class="card"><button class="th" type="button" data-open="letter-albalawi" aria-label="View letter"><img src="assets/thumbs/letter-albalawi.jpg" alt="Recommendation letter from Amal Albalawi" loading="lazy"></button>
+        <div class="in"><blockquote data-ar="أبرز ما يميزها روح المبادرة والحرص على النمو؛ ساعدت الطلاب في المعامل وأسهمت في بيئة تعلم إيجابية.">Stands out for her initiative and eagerness to grow; assisted students in lab sessions and fostered a positive learning environment.</blockquote>
+          <p class="who"><b data-ar="أ. أمل البلوي">Amal Albalawi</b><span data-ar="محاضرة، قسم علوم الحاسب · 27 أغسطس 2025">Lecturer, Computer Science · 27 Aug 2025</span></p>
+          <button class="btn" type="button" data-open="letter-albalawi" data-ar="قراءة الخطاب">Read letter</button></div></article>
+      <article class="card"><button class="th" type="button" data-open="letter-chaffar" aria-label="View letter"><img src="assets/thumbs/letter-chaffar.jpg" alt="Recommendation letter from Dr. Soumaya Chaffar" loading="lazy"></button>
+        <div class="in"><blockquote data-ar="درّستها علم البيانات والتفاعل بين الإنسان والحاسب والتعلّم العميق؛ طالبة متعاونة ومسؤولة تعمل باستقلالية وضمن فريق.">Taught her Data Science, Human-Computer Interaction and Deep Learning; a cooperative, responsible student who works independently and in teams.</blockquote>
+          <p class="who"><b data-ar="د. سمية الشفار">Dr. Soumaya Chaffar</b><span data-ar="أستاذ مشارك، قسم الذكاء الاصطناعي · 22 أكتوبر 2025">Associate Professor, AI Department · 22 Oct 2025</span></p>
+          <button class="btn" type="button" data-open="letter-chaffar" data-ar="قراءة الخطاب">Read letter</button></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.cvb{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.cvb .th{all:unset;cursor:zoom-in;display:block;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.5);border:1px solid var(--line2)}
+.cvb .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cvb p{color:var(--mute);max-width:56ch;margin-top:12px}
+@media(max-width:700px){.cvb{grid-template-columns:1fr}.cvb .th{max-width:300px}}
+</style>
+<section class="band alt" id="cv">
+  <div class="wrap cvb">
+    <button class="th" type="button" data-open="cv" aria-label="View CV"><img src="assets/thumbs/cv.jpg" alt="CV of Wasan Hani Aljohani, page 1" loading="lazy"></button>
+    <div>
+      <p class="kick" data-ar="السيرة الذاتية">Curriculum vitae</p>
+      <h2 style="font-size:clamp(28px,3.6vw,40px)" data-ar="السيرة الذاتية في صفحة واحدة">The one-page CV</h2>
+      <p data-ar="ملخص التعليم والخبرات والمشاريع والتطوير المهني والمراجع. افتح ملف PDF الأصلي أو اعرضه هنا.">Education, experience, projects, professional development and references on a single page. Open the original PDF or view it here.</p>
+      <div class="row">
+        <a class="btn pri" href="assets/files/Wasan_Aljohani_CV.pdf" target="_blank" rel="noopener" data-ar="فتح ملف PDF">Open PDF</a>
+        <button class="btn" type="button" data-open="cv" data-ar="عرض هنا">View here</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ctc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px}
+.ctc .card{padding:24px}
+.way{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.way:last-child{border:0}
+.way svg{width:22px;height:22px;color:var(--sky);flex:none}
+.way div{flex:1}
+.way small{display:block;color:var(--mute);font-size:13px}
+.way a,.way span{overflow-wrap:anywhere}
+.cp{min-height:40px;padding:6px 12px;border-radius:8px;border:1px solid var(--line2);background:transparent;cursor:pointer;font-size:13px;white-space:nowrap}
+.cp:hover{border-color:var(--sky)}
+form label{display:block;font-size:14px;color:var(--mute);margin:14px 0 6px}
+form label:first-of-type{margin-top:0}
+input,textarea{width:100%;font:16px var(--bf);color:var(--ink);background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:11px 13px}
+input:focus,textarea:focus{outline:none;border-color:var(--sky)}
+textarea{min-height:130px;resize:vertical}
+.fa{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.note{font-size:14px;color:var(--mute);margin-top:10px;min-height:1.4em}
+@media(max-width:820px){.ctc{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="hd"><div><p class="kick" data-ar="التواصل">Contact</p><h2 data-ar="لنعمل معاً">Let's work together</h2></div><p data-ar="منفتحة على فرص في الذكاء الاصطناعي وتحليل البيانات والدراسات العليا.">Open to opportunities in AI, data analysis and graduate study.</p></div>
+    <div class="ctc">
+      <div class="card">
+        <div class="way"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg><div><small data-ar="البريد الإلكتروني">Email</small><a href="mailto:wasanhss20@gmail.com" dir="ltr">wasanhss20@gmail.com</a></div><button class="cp" type="button" data-copy="wasanhss20@gmail.com" data-ar="نسخ">Copy</button></div>
+        <div class="way"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/wasanaljohani/" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/wasanaljohani</a></div></div>
+        <div class="way"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg><div><small>GitHub</small><a href="https://github.com/wa6an" target="_blank" rel="noopener" dir="ltr">github.com/wa6an</a></div></div>
+        <div class="way"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><small data-ar="الموقع">Location</small><span data-ar="المملكة العربية السعودية">Saudi Arabia</span></div></div>
+      </div>
+      <form class="card" id="msg" novalidate>
+        <label for="f-name" data-ar="الاسم">Your name</label><input id="f-name" name="name" autocomplete="name" required>
+        <label for="f-org" data-ar="الجهة (اختياري)">Organisation (optional)</label><input id="f-org" name="org" autocomplete="organization">
+        <label for="f-body" data-ar="الرسالة">Message</label><textarea id="f-body" name="body" required></textarea>
+        <div class="fa">
+          <button class="btn pri" type="submit" data-ar="فتح في تطبيق البريد">Open in email app</button>
+          <button class="btn" type="button" id="cp-msg" data-ar="نسخ الرسالة">Copy message</button>
+        </div>
+        <p class="note" id="f-note" role="status" data-ar="يجهّز النموذج رسالة إلى wasanhss20@gmail.com لترسلها من بريدك.">The form prepares a message to wasanhss20@gmail.com for you to send from your own mail.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:28px 0;color:var(--dim);font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+dialog{border:0;padding:0;background:rgba(3,6,12,.96);max-width:100vw;max-height:100vh;width:100vw;height:100vh;color:var(--ink)}
+dialog::backdrop{background:rgba(3,6,12,.92)}
+.lb{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%;padding:12px max(3vw,12px) 16px}
+.lb header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-bottom:10px}
+.lb h3{flex:1;font-size:17px;min-width:12em}
+.lb .stage{position:relative;display:grid;place-items:center;overflow:auto;border-radius:10px}
+.lb img{max-width:100%;max-height:calc(100dvh - 96px);object-fit:contain;border-radius:6px;background:#fff}
+.lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);background:rgba(16,24,39,.9);cursor:pointer;font-size:20px}
+.lb .nv.p{inset-inline-start:6px}.lb .nv.n{inset-inline-end:6px}
+:lang(ar) .lb .nv{transform:translateY(-50%) scaleX(-1)}
+</style>
+<footer class="foot"><div class="wrap"><span data-ar="© 2026 وسن هاني الجهني">© 2026 Wasan Hani Aljohani</span><a href="index.html" data-ar="العودة إلى الصفحة الرئيسية">Back to home</a></div></footer>
+
+<dialog id="lb" aria-label="Document viewer">
+  <div class="lb">
+    <header><h3 id="lb-t"></h3><a class="btn" id="lb-o" target="_blank" rel="noopener" data-ar="فتح الأصل">Open original</a><button class="btn" type="button" id="lb-x" data-ar="إغلاق">Close</button></header>
+    <div class="stage"><img id="lb-i" alt=""><button class="nv p" type="button" id="lb-p" aria-label="Previous" data-ar-label="السابق">‹</button><button class="nv n" type="button" id="lb-n" aria-label="Next" data-ar-label="التالي">›</button></div>
+  </div>
+</dialog>
+
+<script src="assets/site.js"></script>
+<script>
+{
+const T=(en,ar)=>WA.lang()==='ar'?ar:en;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- Documents ---------- */
+const certs=[
+ {k:'aws-ai-practitioner',c:'cloud',iss:['Amazon Web Services','أمازون ويب سيرفسز'],t:['AWS Certified AI Practitioner','شهادة AWS المعتمدة لممارس الذكاء الاصطناعي'],d:['Issued 4 Nov 2026 · valid to 4 Nov 2029','صدرت 4 نوفمبر 2026 · سارية حتى 4 نوفمبر 2029'],id:'409ebe91c8bf40f9a176a0ba45aecb59',v:'https://aws.amazon.com/verification'},
+ {k:'certiprof-aifm',c:'ai',iss:['CertiProf','سيرتي بروف'],t:['AI Foundation Microcredential (AIFM™)','الشهادة المصغّرة في أساسيات الذكاء الاصطناعي (AIFM™)'],d:['Certified 8 Dec 2026 · valid to 8 Dec 2027','اعتُمدت 8 ديسمبر 2026 · سارية حتى 8 ديسمبر 2027'],id:'900002467'},
+ {k:'nvidia-agentic-ai',c:'llm',iss:['NVIDIA Deep Learning Institute','معهد التعلم العميق من NVIDIA'],t:['Building Agentic AI Applications with Large Language Models','بناء تطبيقات الذكاء الاصطناعي الوكيلي بالنماذج اللغوية الكبيرة'],d:['Certificate of Competency · 9 Dec 2026','شهادة كفاءة · 9 ديسمبر 2026'],id:'0dzGSKv_Sv2JyJYYqdJPAQ'},
+ {k:'nvidia-rag-agents',c:'llm',iss:['NVIDIA Deep Learning Institute','معهد التعلم العميق من NVIDIA'],t:['Building RAG Agents with LLMs','بناء وكلاء التوليد المعزّز بالاسترجاع (RAG) بالنماذج اللغوية'],d:['Certificate of Competency · 7 Dec 2026','شهادة كفاءة · 7 ديسمبر 2026'],id:'fzLqJg4gTCaH3ei3bxEVPw'},
+ {k:'nvidia-new-knowledge-llms',c:'llm',iss:['NVIDIA Deep Learning Institute','معهد التعلم العميق من NVIDIA'],t:['Adding New Knowledge to LLMs','إضافة معرفة جديدة إلى النماذج اللغوية الكبيرة'],d:['Certificate of Competency · 2 Dec 2026','شهادة كفاءة · 2 ديسمبر 2026'],id:'rDwP3aMORWm19c7VAEXjqA'},
+ {k:'nvidia-rapid-llm-apps',c:'llm',iss:['NVIDIA Deep Learning Institute','معهد التعلم العميق من NVIDIA'],t:['Rapid Application Development with Large Language Models (LLMs)','التطوير السريع للتطبيقات بالنماذج اللغوية الكبيرة'],d:['Certificate of Competency · 29 Nov 2026','شهادة كفاءة · 29 نوفمبر 2026'],id:'aPlaPSw5QyGg9DRmLridSg'},
+ {k:'ibm-genai-essentials',c:'llm',iss:['IBM · Coursera','IBM · كورسيرا'],t:['Generative AI Essentials: From Fundamentals to Real-World Applications','أساسيات الذكاء الاصطناعي التوليدي: من المبادئ إلى التطبيقات الواقعية'],d:['Course certificate · 16 Nov 2026','شهادة مقرر · 16 نوفمبر 2026'],v:'https://coursera.org/verify/3OA00Q6MGVBZ'},
+ {k:'tuwaiq-ai-foundation',c:'prog',iss:['Tuwaiq Academy','أكاديمية طويق'],t:['Foundational Program in Artificial Intelligence (AI Bootcamp)','البرنامج التأسيسي في الذكاء الاصطناعي'],d:['19 Apr – 25 Jun 2026 · 200 hours','19 أبريل – 25 يونيو 2026 · 200 ساعة'],id:'p6rv6EP'},
+ {k:'sdaia-computer-vision',c:'cv',iss:['Saudi Data & AI Authority (SDAIA)','الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)'],t:['Computer Vision for Developers','رؤية الحاسب للمطورين'],d:['Certificate of Attendance · 17–21 May 2026','شهادة حضور · 17–21 مايو 2026']},
+ {k:'microsoft-excel-data',c:'data',iss:['Microsoft · Coursera','مايكروسوفت · كورسيرا'],t:['Preparing Data for Analysis with Microsoft Excel','تجهيز البيانات للتحليل باستخدام Microsoft Excel'],d:['Course certificate · 3 Jul 2026','شهادة مقرر · 3 يوليو 2026'],v:'https://coursera.org/verify/BDZ0TUNGJNW8'},
+ {k:'masterworks-training',c:'prog',iss:['Master Works, Riyadh','ماستروركس، الرياض'],t:['Cooperative Training Certificate — Data Analysis','شهادة تدريب تعاوني — تحليل البيانات'],d:['15 Jun – 31 Aug 2025','15 يونيو – 31 أغسطس 2025']}
+];
+const extra={
+ 'letter-alsubaihi':['Recommendation — Prof. Dr. I. A. Al-Subaihi','خطاب توصية — أ.د. إبراهيم الصبيحي'],
+ 'letter-albalawi':['Recommendation — Amal Albalawi','خطاب توصية — أ. أمل البلوي'],
+ 'letter-chaffar':['Recommendation — Dr. Soumaya Chaffar','خطاب توصية — د. سمية الشفار'],
+ 'cv':['Curriculum vitae — Wasan Hani Aljohani','السيرة الذاتية — وسن هاني الجهني']
+};
+const cats=[['all','All','الكل'],['llm','LLMs & generative AI','النماذج اللغوية والذكاء التوليدي'],['ai','AI foundations','أساسيات الذكاء الاصطناعي'],['cloud','Cloud AI','الذكاء الاصطناعي السحابي'],['cv','Computer vision','الرؤية الحاسوبية'],['data','Data analysis','تحليل البيانات'],['prog','Programs & training','البرامج والتدريب']];
+let cat='all';
+
+function title(k){const c=certs.find(x=>x.k===k);if(c)return T(c.t[0],c.t[1]);return extra[k]?T(extra[k][0],extra[k][1]):k}
+
+function renderCerts(){
+  document.getElementById('flt').innerHTML=cats.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]===cat}">${esc(T(c[1],c[2]))}${c[0]==='all'?'':' · '+certs.filter(x=>x.c===c[0]).length}</button>`).join('');
+  const list=certs.filter(x=>cat==='all'||x.c===cat);
+  document.getElementById('cert-grid').innerHTML=list.map(c=>`<article class="card ct">
+    <button class="th" type="button" data-open="${c.k}" aria-label="${esc(T('View ','عرض ')+T(c.t[0],c.t[1]))}"><img src="assets/thumbs/${c.k}.jpg" alt="${esc(T(c.t[0],c.t[1]))}"></button>
+    <div class="in"><span class="iss">${esc(T(c.iss[0],c.iss[1]))}</span><h3>${esc(T(c.t[0],c.t[1]))}</h3><span class="dt">${esc(T(c.d[0],c.d[1]))}</span>
+    ${c.id?`<span class="id">${esc(T('ID: ','رقم التحقق: '))}<bdi dir="ltr">${esc(c.id)}</bdi></span>`:''}
+    <div class="acts"><button class="btn" type="button" data-open="${c.k}">${esc(T('View','عرض'))}</button>${c.v?`<a class="btn" href="${esc(c.v)}" target="_blank" rel="noopener">${esc(T('Verify','تحقق'))}</a>`:''}</div></div></article>`).join('');
+}
+document.getElementById('flt').addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;cat=b.dataset.c;renderCerts()});
+
+/* ---------- Skills with evidence ---------- */
+const skills=[
+ ['Computer vision','الرؤية الحاسوبية','YOLO · OpenCV · Python','Smart Crowd Monitoring System; Riayah; SDAIA Computer Vision for Developers','نظام مراقبة الحشود الذكي؛ رعاية؛ دورة رؤية الحاسب للمطورين من سدايا'],
+ ['LLMs, RAG and agentic AI','النماذج اللغوية والتوليد المعزّز والوكلاء','LLM applications · RAG · AI agents','Four NVIDIA DLI competency certificates; IBM Generative AI Essentials; AI Regulatory Impact Analyzer; Riayah','أربع شهادات كفاءة من NVIDIA؛ أساسيات الذكاء التوليدي من IBM؛ محلل الأثر التنظيمي؛ رعاية'],
+ ['Machine learning and deep learning','تعلّم الآلة والتعلّم العميق','Supervised learning · recommender systems · neural networks','B.Sc. in AI; Deep Learning course (Dr. Chaffar); HajjSafe; Tuwaiq AI programs','بكالوريوس الذكاء الاصطناعي؛ مقرر التعلم العميق (د. الشفار)؛ HajjSafe؛ برامج طويق'],
+ ['Data analysis and visualisation','تحليل البيانات وتصويرها','Power BI · Pandas · Alteryx · Excel','Master Works training (5+ dashboards); Microsoft Excel data preparation certificate','تدريب ماستروركس (أكثر من 5 لوحات معلومات)؛ شهادة تجهيز البيانات من مايكروسوفت'],
+ ['Programming','البرمجة','Python · SQL · Java','All four projects; teaching assistant for Java OOP','المشاريع الأربعة؛ مساعدة تدريس لمقرر البرمجة كائنية التوجه بجافا'],
+ ['Databases','قواعد البيانات','Oracle · SQL','Listed on CV; data analysis work at Master Works','مذكورة في السيرة الذاتية؛ أعمال تحليل البيانات في ماستروركس'],
+ ['Cloud and AI foundations','أساسيات الذكاء الاصطناعي والسحابة','AWS AI services · responsible AI basics','AWS Certified AI Practitioner; CertiProf AIFM™','شهادة AWS لممارس الذكاء الاصطناعي؛ شهادة AIFM™ من سيرتي بروف'],
+ ['Mathematical foundations','الأسس الرياضية','Linear algebra · numerical methods','A+ in Math 204 and Math 303 (Prof. Al-Subaihi)','تقدير A+ في رياض 204 ورياض 303 (أ.د. الصبيحي)']
+];
+function renderSkills(){
+  document.getElementById('skills-list').innerHTML=skills.map((s,i)=>`<div class="card"><h3><i style="background:${i%2?'var(--vio)':'var(--sky)'}"></i>${esc(T(s[0],s[1]))}</h3><p class="tools" dir="auto">${esc(s[2])}</p><p class="ev"><b>${esc(T('Evidence: ','الدليل: '))}</b>${esc(T(s[3],s[4]))}</p></div>`).join('');
+}
+
+/* ---------- Heatmap in project 1 ---------- */
+(function(){let h='';for(let y=0;y<8;y++)for(let x=0;x<14;x++){const d=Math.max(0,1-Math.hypot((x-3.5)/3.2,(y-3)/2.6))*0.9+Math.max(0,1-Math.hypot((x-8)/2.5,(y-5.2)/2.4))*0.8;h+=`<rect x="${x*22+6}" y="${y*20+6}" width="20" height="18" rx="2" fill="${d>0.5?'#8B5CF6':'#38BDF8'}" opacity="${(0.06+Math.min(d,1)*0.6).toFixed(2)}"/>`}document.getElementById('hm').innerHTML=h})();
+
+/* ---------- Lightbox ---------- */
+const lb=document.getElementById('lb'),li=document.getElementById('lb-i'),lt=document.getElementById('lb-t'),lo=document.getElementById('lb-o');
+let seq=[],pos=0;
+function show(){const k=seq[pos];li.src=`assets/docs/${k}.jpg`;li.alt=title(k);lt.textContent=title(k);lo.href=k==='cv'?'assets/files/Wasan_Aljohani_CV.pdf':`assets/docs/${k}.jpg`;
+  const many=seq.length>1;document.getElementById('lb-p').hidden=!many;document.getElementById('lb-n').hidden=!many}
+function open(k){
+  if(certs.some(c=>c.k===k)&&!k.startsWith('letter'))seq=certs.filter(x=>cat==='all'||x.c===cat).map(c=>c.k);
+  else if(k.startsWith('letter'))seq=['letter-alsubaihi','letter-albalawi','letter-chaffar'];
+  else seq=[k];
+  if(!seq.includes(k))seq=[k];
+  pos=seq.indexOf(k);show();
+  if(lb.showModal){try{lb.showModal()}catch(e){lb.setAttribute('open','')}}else lb.setAttribute('open','');
+}
+function step(d){pos=(pos+d+seq.length)%seq.length;show()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b){open(b.dataset.open)}});
+document.getElementById('lb-x').onclick=()=>lb.close();
+document.getElementById('lb-p').onclick=()=>step(-1);
+document.getElementById('lb-n').onclick=()=>step(1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('stage'))lb.close()});
+lb.addEventListener('keydown',e=>{const r=document.documentElement.dir==='rtl'?-1:1;if(e.key==='ArrowRight')step(r);if(e.key==='ArrowLeft')step(-r)});
+
+/* ---------- Contact ---------- */
+const note=document.getElementById('f-note');
+const gv=id=>document.getElementById(id).value.trim();
+function compose(){return{n:gv('f-name'),o:gv('f-org'),b:gv('f-body')}}
+function text(m){return `${m.b}\n\n— ${m.n}${m.o?', '+m.o:''}`}
+function setNote(msg){note.removeAttribute('data-ar');note.removeAttribute('data-en');note.textContent=msg}
+document.getElementById('msg').addEventListener('submit',e=>{e.preventDefault();const m=compose();
+  if(!m.n||!m.b){setNote(T('Please add your name and a message.','يرجى كتابة الاسم والرسالة.'));return}
+  const subj=`Portfolio enquiry from ${m.n}${m.o?' ('+m.o+')':''}`;
+  location.href=`mailto:wasanhss20@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(text(m))}`;
+  setNote(T('If no email app opened, use "Copy message" and send it to wasanhss20@gmail.com.','إذا لم يُفتح تطبيق البريد، استخدم «نسخ الرسالة» وأرسلها إلى wasanhss20@gmail.com.'))});
+function copy(s,btn){const done=()=>{const o=btn.textContent;btn.textContent=T('Copied','تم النسخ');setTimeout(()=>btn.textContent=o,1600)};
+  try{navigator.clipboard.writeText(s).then(done,()=>setNote(s))}catch(e){setNote(s)}}
+document.getElementById('cp-msg').addEventListener('click',e=>{const m=compose();if(!m.b){setNote(T('Write a message first.','اكتب رسالة أولاً.'));return}copy(text(m),e.currentTarget)});
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copy,b)));
+
+/* ---------- Active section in nav ---------- */
+const navl=[...document.querySelectorAll('.links a')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){navl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
+
+function renderAll(){renderCerts();renderSkills();if(lb.open)show()}
+document.addEventListener('langchange',renderAll);
+renderAll();
+if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)setTimeout(()=>t.scrollIntoView(),60)}
+}
+</script>
+</body>
+</html>

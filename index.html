@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wasan Aljohani — AI Portfolio</title>
+<meta name="claude:search" content="A bilingual English and Arabic personal portfolio landing page for an Artificial Intelligence graduate. A dark screen with an animated neural-network field, the person's name, a short profile and four large buttons leading to the full portfolio, the CV, certificates and contact details. Resembles a developer or data-science personal site.">
+<meta name="description" content="Wasan Hani Aljohani — Artificial Intelligence graduate, Prince Mugrin University. Data analysis, machine learning, computer vision and LLM applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-title-ar="وسن الجهني — ملف أعمال الذكاء الاصطناعي">
+<style>
+.land{position:relative;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;background:radial-gradient(120% 80% at 85% 30%,#0f1d36 0%,var(--bg) 60%)}
+.land::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(90% 70% at 70% 40%,#000 20%,transparent 75%);pointer-events:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px max(5vw,18px)}
+.mark{display:flex;align-items:center;gap:10px;font:600 15px var(--hf);color:var(--ink)}
+.mark svg{width:30px;height:30px}
+.top nav{display:flex;gap:8px;align-items:center}
+.stage{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,60px);max-width:1280px;width:100%;margin:0 auto;padding:clamp(12px,3vw,40px) max(5vw,18px)}
+.field{position:relative;aspect-ratio:1/1;max-height:70svh;width:100%}
+.field canvas{position:absolute;inset:0;width:100%;height:100%}
+.field .tag{position:absolute;font-size:13px;color:var(--mute);background:rgba(16,24,39,.85);border:1px solid var(--line2);padding:4px 10px;border-radius:999px;white-space:nowrap}
+:lang(ar) .copy .ar-name{display:none}
+.copy .ar-name{font:600 clamp(20px,2.6vw,28px) "IBM Plex Sans Arabic",sans-serif;color:var(--mute);margin-bottom:6px}
+.copy h1{font-size:clamp(40px,6vw,72px);line-height:1}
+.copy .role{margin-top:16px;font:500 clamp(17px,1.8vw,20px) var(--hf);color:var(--sky)}
+.copy .sum{margin-top:14px;color:var(--mute);max-width:56ch;font-size:17px}
+.acts{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px}
+.act{display:flex;align-items:center;gap:14px;padding:16px 18px;min-height:72px;border-radius:var(--r);border:1px solid var(--line2);background:rgba(16,24,39,.9);color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s,background .2s}
+.act:hover{text-decoration:none;border-color:var(--sky);transform:translateY(-2px)}
+.act svg{width:26px;height:26px;flex:none;color:var(--sky)}
+.act b{display:block;font:600 16px var(--hf)}
+.act span{display:block;font-size:13px;color:var(--mute)}
+.act.pri{background:linear-gradient(135deg,#0e3a52,#1d2a55);border-color:#2f6f96}
+.strip{position:relative;border-top:1px solid var(--line);background:rgba(11,18,32,.8)}
+.strip ul{list-style:none;margin:0 auto;max-width:1280px;padding:16px max(5vw,18px);display:flex;flex-wrap:wrap;gap:10px 36px;color:var(--mute);font-size:14px}
+.strip b{color:var(--ink);font:600 18px var(--hf);margin-inline-end:6px}
+@media(max-width:860px){.stage{grid-template-columns:1fr}.field{order:-1;aspect-ratio:16/9;max-height:none}.field .tag{display:none}}
+@media(max-width:600px){.acts{grid-template-columns:1fr}.mark span{display:none}.strip ul{gap:8px 20px}}
+</style>
+<main class="land">
+  <header class="top">
+    <div class="mark" aria-label="Wasan Aljohani">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="1" y="1" width="30" height="30" rx="8" fill="#101827" stroke="#24385a"/><path d="M7 10l4.5 12L16 12l4.5 10L25 10" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="12" r="2" fill="#8B5CF6"/></svg>
+      <span data-ar="وسن الجهني">Wasan Aljohani</span>
+    </div>
+    <nav>
+      <a class="ico" href="https://www.linkedin.com/in/wasanaljohani/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H9z"/></svg></a>
+      <a class="ico" href="https://github.com/wa6an" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg></a>
+      <button class="lang" type="button">العربية</button>
+    </nav>
+  </header>
+
+  <section class="stage">
+    <div class="copy">
+      <p class="ar-name" lang="ar">وسن هاني الجهني</p>
+      <h1 data-ar="وسن هاني الجهني">Wasan Hani Aljohani</h1>
+      <p class="role" data-ar="خريجة ذكاء اصطناعي · تحليل البيانات · الرؤية الحاسوبية · تطبيقات النماذج اللغوية">Artificial Intelligence graduate · Data analysis · Computer vision · LLM applications</p>
+      <p class="sum" data-ar="حاصلة على بكالوريوس الذكاء الاصطناعي من جامعة الأمير مقرن بن عبدالعزيز (2026). تدربت محللةً للبيانات في ماستروركس بالرياض، وعملت مساعدة تدريس، وبنت مشاريع في الرؤية الحاسوبية والنماذج اللغوية الكبيرة.">Bachelor's in Artificial Intelligence from Prince Mugrin University (2026). Trained as a data analyst at Master Works in Riyadh, served as a teaching assistant, and has built projects in computer vision and large language models.</p>
+      <div class="acts">
+        <a class="act pri" href="portfolio.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2.4"/><circle cx="12" cy="12" r="2"/><path d="M7 6.8l3.3 4M7 17.2l3.3-4M14 12h2.6"/></svg>
+          <div><b data-ar="استعراض ملف الأعمال">Explore portfolio</b><span data-ar="الخبرات والمشاريع والمهارات">Experience, projects and skills</span></div>
+        </a>
+        <a class="act" href="portfolio.html#cv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 005 4.5v15A1.5 1.5 0 006.5 21h11a1.5 1.5 0 001.5-1.5V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg>
+          <div><b data-ar="السيرة الذاتية">Curriculum vitae</b><span data-ar="عرض وتنزيل بصيغة PDF">View and download PDF</span></div>
+        </a>
+        <a class="act" href="portfolio.html#certificates">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 13.8L7.5 21l4.5-2.3 4.5 2.3-1.5-7.2M9.8 9l1.5 1.5 3-3"/></svg>
+          <div><b data-ar="الشهادات">Certificates</b><span data-ar="11 وثيقة أصلية قابلة للعرض">11 original documents</span></div>
+        </a>
+        <a class="act" href="portfolio.html#contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
+          <div><b data-ar="تواصل معي">Contact</b><span data-ar="البريد الإلكتروني ولينكدإن">Email and LinkedIn</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="field" aria-hidden="true">
+      <canvas id="nn"></canvas>
+      <span class="tag" style="top:6%;inset-inline-start:4%" data-ar="مدخلات: بيانات">input · data</span>
+      <span class="tag" style="bottom:8%;inset-inline-start:38%" data-ar="طبقات مخفية">hidden layers</span>
+      <span class="tag" style="top:14%;inset-inline-end:2%" data-ar="مخرجات: قرار">output · decision</span>
+    </div>
+  </section>
+
+  <footer class="strip">
+    <ul>
+      <li><b>3.50</b><span data-ar="المعدل من 4.00">GPA out of 4.00</span></li>
+      <li><b>4</b><span data-ar="مشاريع ذكاء اصطناعي">AI projects</span></li>
+      <li><b>11</b><span data-ar="شهادة ووثيقة تدريب">certificates and training documents</span></li>
+      <li><b>3</b><span data-ar="خطابات توصية أكاديمية">academic recommendation letters</span></li>
+    </ul>
+  </footer>
+</main>
+<script src="assets/site.js"></script>
+<script>{WA.neural(document.getElementById('nn'),{layers:[4,7,9,7,3]})}</script>
+</body>
+</html>
